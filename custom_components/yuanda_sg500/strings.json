@@ -3,10 +3,14 @@
     "step": {
       "user": {
         "title": "远大新风 SG500",
-        "description": "填写桥接服务地址（运行 yuanda_ha_bridge.py 的机器）。",
+        "description": "推荐使用「本地转发」：由本集成在 9000 端口顶替原厂云端，WiFi 模块的服务器地址指向本机即可，无需另开进程。",
         "data": {
-          "bridge_url": "桥接服务地址（如 http://192.168.1.10:9123）",
-          "scan_interval": "轮询间隔（秒）"
+          "mode": "运行模式",
+          "listen_port": "本地监听端口（模块指向这里）",
+          "bridge_url": "外部桥接服务地址（仅 bridge 模式）",
+          "cloud_host": "原厂云端地址",
+          "cloud_port": "原厂云端端口",
+          "scan_interval": "轮询间隔（秒，仅 bridge 模式）"
         }
       }
     },
@@ -14,7 +18,8 @@
       "already_configured": "该集成已配置"
     },
     "error": {
-      "cannot_connect": "无法连接桥接服务，请检查地址与桥接服务是否运行"
+      "cannot_connect": "无法连接桥接服务，请检查地址与桥接服务是否运行",
+      "port_in_use": "该端口已被占用，请换一个端口或先停掉占用它的程序"
     }
   },
   "options": {
@@ -22,9 +27,21 @@
       "init": {
         "title": "远大新风 SG500 选项",
         "data": {
-          "bridge_url": "桥接服务地址",
-          "scan_interval": "轮询间隔（秒）"
+          "mode": "运行模式",
+          "listen_port": "本地监听端口（模块指向这里）",
+          "bridge_url": "外部桥接服务地址（仅 bridge 模式）",
+          "cloud_host": "原厂云端地址",
+          "cloud_port": "原厂云端端口",
+          "scan_interval": "轮询间隔（秒，仅 bridge 模式）"
         }
+      }
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "local": "本地转发（推荐，集成自己监听 9000）",
+        "bridge": "外部桥接服务（轮询 HTTP API）"
       }
     }
   },

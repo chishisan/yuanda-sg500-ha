@@ -2,11 +2,22 @@
 
 DOMAIN = "yuanda_sg500"
 
+CONF_MODE = "mode"
 CONF_BRIDGE_URL = "bridge_url"
 CONF_SCAN_INTERVAL = "scan_interval"
+CONF_LISTEN_PORT = "listen_port"
+CONF_CLOUD_HOST = "cloud_host"
+CONF_CLOUD_PORT = "cloud_port"
 
+MODE_LOCAL = "local"
+MODE_BRIDGE = "bridge"
+
+DEFAULT_MODE = MODE_LOCAL
 DEFAULT_BRIDGE_URL = "http://homeassistant.local:9123"
 DEFAULT_SCAN_INTERVAL = 5
+DEFAULT_LISTEN_PORT = 9000
+DEFAULT_CLOUD_HOST = "111.230.217.138"
+DEFAULT_CLOUD_PORT = 9000
 
 FAN = "fan"
 SENSOR_CO2 = "co2"

@@ -1,7 +1,9 @@
 {
   "domain": "yuanda_sg500",
   "name": "远大新风 SG500",
-  "codeowners": ["@chishisan"],
+  "codeowners": [
+    "@chishisan"
+  ],
   "config_flow": true,
   "dependencies": [],
   "documentation": "https://github.com/chishisan/yuanda-sg500-ha",
@@ -9,5 +11,5 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/chishisan/yuanda-sg500-ha/issues",
   "requirements": [],
-  "version": "1.0.0"
+  "version": "1.2.0"
 }
