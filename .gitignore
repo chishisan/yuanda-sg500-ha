@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+yuanda_seq.txt
+yuanda_power.txt
+*.log

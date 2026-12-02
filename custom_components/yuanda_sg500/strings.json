@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "远大新风 SG500",
+        "description": "填写桥接服务地址（运行 yuanda_ha_bridge.py 的机器）。",
+        "data": {
+          "bridge_url": "桥接服务地址（如 http://192.168.1.10:9123）",
+          "scan_interval": "轮询间隔（秒）"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "该集成已配置"
+    },
+    "error": {
+      "cannot_connect": "无法连接桥接服务，请检查地址与桥接服务是否运行"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "远大新风 SG500 选项",
+        "data": {
+          "bridge_url": "桥接服务地址",
+          "scan_interval": "轮询间隔（秒）"
+        }
+      }
+    }
+  },
+  "entity": {
+    "fan": {
+      "fan": {
+        "name": "新风"
+      }
+    }
+  }
+}
